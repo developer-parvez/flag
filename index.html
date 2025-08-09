@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bangladeshi Flag Animation</title>
+  <style>
+    body {
+      background: #eee;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .flag-container {
+      perspective: 800px;
+    }
+    .flag {
+      width: 400px;
+      height: 240px;
+      background: #006a4e;
+      position: relative;
+      border: 2px solid #222;
+      border-radius: 6px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+      animation: wave 2s infinite linear;
+      transform-origin: left center;
+      overflow: hidden;
+    }
+    .circle {
+      position: absolute;
+      left: 120px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 120px;
+      height: 120px;
+      background: #f42a41;
+      border-radius: 50%;
+      box-shadow: 0 0 10px #f42a41aa;
+    }
+    @keyframes wave {
+      0% { transform: rotateY(0deg) skewY(0deg); }
+      25% { transform: rotateY(-6deg) skewY(-2deg); }
+      50% { transform: rotateY(0deg) skewY(0deg); }
+      75% { transform: rotateY(6deg) skewY(2deg); }
+      100% { transform: rotateY(0deg) skewY(0deg); }
+    }
+  </style>
+</head>
+<body>
+  <div class="flag-container">
+    <div class="flag">
+      <div class="circle"></div>
+    </div>
+  </div>
+</body>
+</html>
